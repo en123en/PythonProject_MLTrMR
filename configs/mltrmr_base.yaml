@@ -1,0 +1,32 @@
+# ========= 数据 =========
+root: data/dfid
+device: cpu
+batch_size: 16
+num_workers: 4
+
+# ========= 模型 =========
+input_size: 512
+patch_size: 16
+in_channels: 3
+embed_dim: 512
+encoder_num_layer: 8
+decoder_num_layer: 4
+num_heads: 8
+mlp_ratio: 4.0
+num_classes: 4
+random_mask_ratio: true
+mask_ratio_down: 0.2
+mask_ratio_up: 0.9
+latent_backbone: resnet50
+latent_pretrained: true
+latent_freeze: false
+aux_loss: true
+ada_ln: true
+masked_shortcut: true
+rel_pos: true
+
+# ========= 训练 =========
+lr: 1.5e-4
+weight_decay: 5.0e-5
+epochs: 100
+warmup: 10

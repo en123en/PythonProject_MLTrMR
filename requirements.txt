@@ -1,0 +1,21 @@
+# 核心依赖
+torch>=1.12.0
+torchvision>=0.13.0
+timm>=0.6.0
+
+# NumPy 2.x 支持（Python 3.13 需要）
+numpy>=2.0.0
+
+# 数据处理（升级到支持 NumPy 2.x 的版本）
+scipy>=1.14.0  # scipy 1.14+ 支持 NumPy 2.x
+scikit-learn>=1.5.0  # sklearn 1.5+ 支持 NumPy 2.x
+scikit-image>=0.24.0  # scikit-image 0.24+ 支持 NumPy 2.x
+pandas>=2.2.0  # pandas 2.2+ 支持 NumPy 2.x
+
+# 工具库
+PyYAML>=6.0
+Pillow>=10.0.0
+tqdm>=4.62.0
+opencv-python>=4.5.0
+matplotlib>=3.9.0  # matplotlib 3.9+ 支持 NumPy 2.x
+
